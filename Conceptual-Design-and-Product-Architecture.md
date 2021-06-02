@@ -66,7 +66,7 @@
 ### Design 1
 ![](https://user-images.githubusercontent.com/83586374/120416543-f3e17e80-c37a-11eb-9774-f5704007e772.jpeg)
 ### Design 2
-https://user-images.githubusercontent.com/83586374/120417240-2b9cf600-c37c-11eb-8175-8950cbcae731.jpeg
+![](https://user-images.githubusercontent.com/83586374/120417240-2b9cf600-c37c-11eb-8175-8950cbcae731.jpeg)
 ### Design 3
 
 ### Design 4
