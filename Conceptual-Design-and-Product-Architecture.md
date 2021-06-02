@@ -8,9 +8,61 @@
 |4|  Dispense the capsules     |
 |5|  Collect the capsules     |
 |6| Alert the shortage of capsules |
-|7|  Set the remider  |
+|7|  Set the reminder  |
 |8|  Display the reminder |
 |9| Indicate capsule dispense  |
-|10| Time remider for the prescribed medicine     |
+|10| Time reminder for the prescribed medicine     |
+
+## 1.2 Function Tree:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## 1.3 Functions Clustering:
+
+
+
+
+
+
+
+
+
+
+## Sub-Systems Identified:
+
+
+
+
+
+
+## Establishing Means-
+## Morphological Chart:
+
+
+
+
+
+
+
+
+
+
+
+## Concept Generation:
+### Design 1
 
 
