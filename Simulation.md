@@ -1,5 +1,10 @@
 # 3D Model Assembly File
-## [Click here](https://github.com/L-division-2020-2021-odd/Repo-11/files/6900086/Virtual.Implementation.zip) to download zipped file of the 3D Model
+### [Click here](https://github.com/L-division-2020-2021-odd/Repo-11/files/6900086/Virtual.Implementation.zip) to download zipped file of the 3D Model
+## Animation of the 3D model
+### Top View
+![demo](https://user-images.githubusercontent.com/83758008/127487136-d5dbe8a3-88c2-4f33-855b-09d133ca8b77.gif)
+### Side View
+![demo2](https://user-images.githubusercontent.com/83758008/127487133-8dce9e7a-aef6-4ecd-97db-867535159daf.gif)
 
 
 # Tinkercad Circuit Simulation
