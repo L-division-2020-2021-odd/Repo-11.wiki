@@ -13,3 +13,4 @@
 # Tinkercad Circuit Simulation
 
 ## To open the tinkercad integrated circuit:- [Click here](https://www.tinkercad.com/things/211p7ZRbu2U-copy-of-integrated-circuit/editel?sharecode=ajTc-PqtCiNDxLVT0Py_fBfo9E7kPUt7KIRUrajQHkc)
+To visit my friend's github [Click here](https://github.com/M-Division-2020-2021-Even/Repo_15/wiki/Simulation)
