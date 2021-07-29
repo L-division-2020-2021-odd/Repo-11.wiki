@@ -6,6 +6,8 @@
 ### Side View
 ![demo2](https://user-images.githubusercontent.com/83758008/127487133-8dce9e7a-aef6-4ecd-97db-867535159daf.gif)
 
+## 360 Degree view of the 3D model
+![360](https://user-images.githubusercontent.com/83758008/127490588-d09e9c16-f56a-4b94-9a29-ef1b1aeae76a.gif)
 
 # Tinkercad Circuit Simulation
 
