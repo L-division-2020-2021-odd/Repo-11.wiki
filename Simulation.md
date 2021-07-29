@@ -1,5 +1,6 @@
 # 3D Model Assembly File
-### [Click here](https://github.com/L-division-2020-2021-odd/Repo-11/files/6900086/Virtual.Implementation.zip) to download zipped file of the 3D Model
+### To download zipped file of the 3D Model:- [Click here](https://github.com/L-division-2020-2021-odd/Repo-11/files/6900086/Virtual.Implementation.zip)
+### Watch the video documentation:- [Click here](https://drive.google.com/file/d/14h_Zw_1dCuglD-4A2vCbumdyFnAA2eKW/view?usp=sharing)
 ## Animation of the 3D model
 ### Top View
 ![demo](https://user-images.githubusercontent.com/83758008/127487136-d5dbe8a3-88c2-4f33-855b-09d133ca8b77.gif)
